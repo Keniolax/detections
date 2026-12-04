@@ -5,8 +5,9 @@ Eight detection rules for Linux attacker techniques, written in
 running the real technique against the [home-soc-lab](https://github.com/Keniolax/home-soc-lab)
 SIEM and watching the rule fire.
 
-Week 4 of this bootcamp mapped what that lab could and could not detect and
-found it blind to most of the ATT&CK matrix. These rules close the part of that
+A [coverage run](https://github.com/Keniolax/home-soc-lab/blob/main/docs/coverage.md)
+mapped what that lab could and could not detect and found it blind to most of
+the ATT&CK matrix. These rules close the part of that
 gap the lab can actually see.
 
 ## What it detects
